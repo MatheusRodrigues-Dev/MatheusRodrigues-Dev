@@ -74,9 +74,7 @@ Some areas and projects I have been involved with include:
 - 🎣 **Smart Fish Finder** — sonar-based fishing technology, application evolution and user experience improvements.
 - ⚡ **Smart Energy** — energy monitoring interfaces, data visualization and connected-product workflows.
 - 🧪 **Smart AI Doser** — software for intelligent chemical dosage in water and wastewater treatment environments.
-- 🏭 **Smart Produção** — manufacturing, materials, traceability, production orders, quality and integration workflows.
 - ⏱️ **Ponto Horas** — time tracking and work-hour management.
-- 🧾 **Fiscal Hub** — internal fiscal and administrative workflow support.
 - 💼 **Administrative and operational systems** — tools that connect finance, production, people and company processes.
 
 > Some professional projects are private because they are internal company systems or contain proprietary technology.
